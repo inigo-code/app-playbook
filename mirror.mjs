@@ -10,7 +10,7 @@
 //
 // Then commit and push both repos. Needs Node 22+ and the website folder beside this one (../My Website).
 import { execSync } from "node:child_process";
-import { copyFileSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -22,7 +22,10 @@ copyFileSync(join(here, "PLAYBOOK.md"), join(site, "src/assets/playbook/PLAYBOOK
 execSync("npx @11ty/eleventy --quiet", { cwd: site, stdio: "inherit" });
 
 let html = readFileSync(join(site, "_site/playbook/index.html"), "utf8");
-rmSync(join(here, "assets"), { recursive: true, force: true });
+// Clear the copied assets, but keep assets/readme: the README's own pictures, drawn by the website's social/playbook/render.mjs.
+for (const d of existsSync(join(here, "assets")) ? readdirSync(join(here, "assets")) : []) {
+  if (d !== "readme") rmSync(join(here, "assets", d), { recursive: true, force: true });
+}
 
 const local = new Set();
 const keep = (p) => { local.add(p); return p.slice(1); };   // "/assets/x" → "assets/x"
