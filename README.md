@@ -22,6 +22,10 @@ A free, step-by-step playbook for first-time app builders and vibe coders. It ta
 
 It grew out of building the [Heart Apps](https://heartapps.github.io/) with AI agents: four Android apps in Expo and React Native, released on Google Play.
 
+## Licence
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([full text](LICENSE)): you may share, translate and adapt the playbook, for teaching or commercial use too, as long as you credit Inigo Papu Vinodhan and link to https://inigo.co.in/playbook/ or this repository, and say if you changed it.
+
 ## Suggest a change
 
 Found a step that's wrong or missing? [Open an issue](https://github.com/inigo-code/app-playbook/issues).
