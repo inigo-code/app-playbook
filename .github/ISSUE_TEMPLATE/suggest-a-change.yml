@@ -1,0 +1,46 @@
+name: Suggest a change
+description: A step that's wrong, out of date or missing
+title: "Stage <n>: "
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Which part?
+      options:
+        - What you need
+        - Ground rules
+        - "1. Idea and brief"
+        - "2. Name, icon and logo"
+        - "3. Look and feel"
+        - "4. Project setup"
+        - "5. Data and backend"
+        - "6. Building it"
+        - "7. Quality check"
+        - "8. Builds and signing"
+        - "9. Website and privacy policy"
+        - "10. Store listing"
+        - "11. Google Play Console"
+        - "12. Release and after"
+        - Traps
+        - Templates
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you or your agent did, and where it went wrong or felt unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have helped?
+      description: The step, warning or wording you'd add.
+  - type: input
+    id: agent
+    attributes:
+      label: Which agent did you use?
+      placeholder: Claude Code, Codex, Cursor, Gemini CLI...
