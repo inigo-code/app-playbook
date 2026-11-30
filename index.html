@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  
+  
+  
+  <title>The App Playbook: build your first app · Inigo Papu Vinodhan</title>
+  <meta name="description" content="A free, step-by-step playbook for first-time app builders: twelve stages from idea to Google Play, with a gate at each one. Hand it to your AI coding agent and decide as you go.">
+  <meta property="og:title" content="The App Playbook · Inigo Papu Vinodhan">
+  <meta property="og:description" content="A free, step-by-step playbook for first-time app builders: twelve stages from idea to Google Play, with a gate at each one. Hand it to your AI coding agent and decide as you go.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inigo.co.in/playbook/">
+  
+  <meta property="og:image" content="https://inigo.co.in/assets/og/playbook.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="The App Playbook">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The App Playbook · Inigo Papu Vinodhan">
+  <meta name="twitter:description" content="A free, step-by-step playbook for first-time app builders: twelve stages from idea to Google Play, with a gate at each one. Hand it to your AI coding agent and decide as you go.">
+  <meta name="twitter:image" content="https://inigo.co.in/assets/og/playbook.jpg">
+  <meta name="author" content="J. Inigo Papu Vinodhan">
+  <meta property="og:site_name" content="Inigo Papu Vinodhan">
+  <meta property="og:locale" content="en_IN">
+  
+  <meta name="keywords" content="app playbook, vibe coding, first app, build an Android app, Expo, Google Play, AI coding agent, Claude Code">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="alternate" type="application/atom+xml" title="Inigo Papu Vinodhan: articles and study notes" href="https://inigo.co.in/feed.xml">
+  <link rel="author" href="https://inigo.co.in/about/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://inigo.co.in/#person","name":"J. Inigo Papu Vinodhan","alternateName":["Inigo Papu Vinodhan","J. Inigo","Inigo"],"url":"https://inigo.co.in/","image":"https://inigo.co.in/assets/inigo.webp","email":"mailto:inigo@tosstheworld.org","jobTitle":"Assistant Professor, Department of Business Administration","description":"Assistant Professor of Business Administration at St. Joseph's College (Autonomous), Tiruchirappalli. CV, research, writing and course materials for students.","worksFor":{"@type":"CollegeOrUniversity","name":"St. Joseph's College (Autonomous), Tiruchirappalli","address":{"@type":"PostalAddress","addressLocality":"Tiruchirappalli","addressRegion":"Tamil Nadu","addressCountry":"IN"}},"alumniOf":[{"@type":"CollegeOrUniversity","name":"M.A.M. College of Engineering and Technology"},{"@type":"CollegeOrUniversity","name":"Karunya University"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"B.Tech. (CSE)"},{"@type":"EducationalOccupationalCredential","name":"M.B.A."},{"@type":"EducationalOccupationalCredential","name":"UGC-NET"},{"@type":"EducationalOccupationalCredential","name":"TNSET"}],"knowsAbout":["Occupational stress and quality of work life","Green HRM","NGO management and community literacy","Management and people","Marketing and enterprise","Numbers and systems","Economics and finance","Law, operations and global business"],"founder":{"@type":"NGO","name":"TOSS Charitable Trust","url":"https://tosstheworld.org","foundingDate":"2009-03-19","address":{"@type":"PostalAddress","addressLocality":"Tiruchirappalli","addressCountry":"IN"}},"sameAs":["https://www.sjctni.edu/Department/StaffProfile/T20BU51.pdf","https://www.facebook.com/inigotheseyalyst/","https://github.com/daprofezza","https://www.instagram.com/inigo_theseyalyst/","https://www.linkedin.com/in/inigojoseph","https://www.facebook.com/seyalyst/"]},{"@type":"WebSite","@id":"https://inigo.co.in/#website","url":"https://inigo.co.in/","name":"Inigo Papu Vinodhan","inLanguage":"en-IN","publisher":{"@id":"https://inigo.co.in/#person"},"author":{"@id":"https://inigo.co.in/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://inigo.co.in/"},{"@type":"ListItem","position":2,"name":"The App Playbook","item":"https://inigo.co.in/playbook/"}]}]}</script>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0d2a1c" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#071a10" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://inigo.co.in/playbook/">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500..700&family=Red+Hat+Display:wght@400..900&family=Red+Hat+Text:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/playbook/playbook.css">
+  
+  <script type="module" src="assets/playbook/playbook.js"></script>
+  <script src="assets/fx.js" defer></script>
+  <script>document.documentElement.classList.add("js"); if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(() => document.documentElement.classList.add("reveal-on"));</script>
+</head>
+<body>
+  <div class="top-mark" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="wordmark" href="https://inigo.co.in/" translate="no" aria-label="Inigo Papu Vinodhan, home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" class="logo" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="57" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="60" cy="60" r="53" fill="none" stroke="currentColor" stroke-width=".7" stroke-dasharray="1.2 2.6" stroke-linecap="round"/><path d="M54.52 104.66 A45 45 0 0 1 16.74 47.60 M65.48 104.66 A45 45 0 0 0 103.26 47.60 " fill="none" stroke="#f6e016" stroke-width="1.3" stroke-linecap="round"/><path class="leaves" d="M47.60 103.26 Q47.18 97.07 41.42 94.76 Q41.84 100.95 47.60 103.26 Z M38.18 99.36 Q32.80 96.99 28.41 100.91 Q33.79 103.27 38.18 99.36 Z M29.89 93.44 Q32.10 88.33 28.27 84.28 Q26.07 89.39 29.89 93.44 Z M23.14 85.81 Q19.84 81.73 14.82 83.27 Q18.12 87.35 23.14 85.81 Z M18.28 76.86 Q22.10 73.74 20.51 69.07 Q16.68 72.19 18.28 76.86 Z M15.55 67.04 Q14.65 62.51 10.07 61.92 Q10.97 66.46 15.55 67.04 Z M15.11 56.86 Q19.34 56.02 19.73 51.73 Q15.50 52.57 15.11 56.86 Z M72.40 103.26 Q78.16 100.95 78.58 94.76 Q72.82 97.07 72.40 103.26 Z M81.82 99.36 Q86.21 103.27 91.59 100.91 Q87.20 96.99 81.82 99.36 Z M90.11 93.44 Q93.93 89.39 91.73 84.28 Q87.90 88.33 90.11 93.44 Z M96.86 85.81 Q101.88 87.35 105.18 83.27 Q100.16 81.73 96.86 85.81 Z M101.72 76.86 Q103.32 72.19 99.49 69.07 Q97.90 73.74 101.72 76.86 Z M104.45 67.04 Q109.03 66.46 109.93 61.92 Q105.35 62.51 104.45 67.04 Z M104.89 56.86 Q104.50 52.57 100.27 51.73 Q100.66 56.02 104.89 56.86 Z " fill="none" stroke="#f6e016" stroke-width="1.25" stroke-linejoin="round"/><path d="M60 109.2 C54.6 105.4 55.2 100.6 58 100.6 C59 100.6 59.6 101.3 60 102 C60.4 101.3 61 100.6 62 100.6 C64.8 100.6 65.4 105.4 60 109.2 Z" fill="#f6e016"/><path d="M60 7.5 L61.5 11.6 L65.6 13 L61.5 14.4 L60 18.5 L58.5 14.4 L54.4 13 L58.5 11.6 Z" fill="currentColor"/><g transform="translate(-2 0)" fill="currentColor"><path d="M37.8 31 H61.2 V34 H59 Q55.2 34.2 55.2 38 V69 C55.2 80.5 47.8 85.5 39.5 85.5 C34.6 85.5 31.4 83 31.4 79.6 C31.4 76.6 33.6 74.6 36.4 74.6 C39.2 74.6 41.2 76.6 41.2 79.2 C41.2 80.6 40.6 81.7 40 82.4 C44.2 82 45.8 77.8 45.8 70 V38 Q45.8 34.2 42 34 H37.8 Z"/><path d="M68 31 H93 V34 H89.6 Q85.4 34.2 85.4 38 V75 Q85.4 78.8 89.6 79 H93 V82 H68 V79 H71.4 Q75.6 78.8 75.6 75 V38 Q75.6 34.2 71.4 34 H68 Z"/><circle cx="61.8" cy="78.6" r="3.4" fill="#f6e016"/></g></svg></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav" aria-label="Main">
+        
+        
+          <a href="https://inigo.co.in/">Home</a>
+        
+          <a href="https://inigo.co.in/about/">About</a>
+        
+          <a href="https://inigo.co.in/cv/">CV</a>
+        
+          <a href="https://inigo.co.in/articles/">Articles</a>
+        
+          <a href="https://inigo.co.in/resources/">Resources</a>
+        
+          <a href="https://inigo.co.in/community/">Community</a>
+        
+          <a href="https://inigo.co.in/press/">In the news</a>
+        
+          <a href="https://inigo.co.in/contact/">Contact</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap playbook-page">
+  <header class="page-head pb-head">
+    <p class="eyebrow">For first-time app builders</p>
+    <h1>The App <span class="hl">Playbook</span></h1>
+    <p class="lead">Twelve stages from an idea to Google Play, written for you and your AI coding agent. The agent does the work. You decide at every gate.</p>
+    <p class="actions">
+      <a class="button" href="PLAYBOOK.md" download="PLAYBOOK.md">Download PLAYBOOK.md</a>
+      <button class="button ghost" type="button" data-copy-file="PLAYBOOK.md">Copy it for your agent</button>
+    </p>
+    <p class="pb-head-note">Free · version 1.0 · <a href="https://github.com/inigo-code/app-playbook" rel="noopener">On GitHub ↗</a></p>
+    <span class="head-motif"><svg class="motif" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="78" y="34" width="84" height="172" rx="16" pathLength="1" style="--i:0"/><path d="M108 46 H132" pathLength="1" style="--i:1"/><path d="M94 78 H146 M94 98 H136 M94 118 H142" pathLength="1" style="--i:2"/><path d="M94 146 l7 7 13 -14" class="a" pathLength="1" style="--i:3"/><path d="M120 190 c-6 -5 -11 -9 -11 -14 a5.5 5.5 0 0 1 11 -2 a5.5 5.5 0 0 1 11 2 c0 5 -5 9 -11 14 Z" class="a" pathLength="1" style="--i:4"/><path d="M40 196 C48 160 40 128 56 104 M184 64 C200 88 192 120 204 150" pathLength="1" style="--i:5"/></svg>
+</span>
+  </header>
+
+  <section class="pb-section pb-how" aria-labelledby="how-title">
+    <div class="section-head">
+      <h2 id="how-title">Three steps to start</h2>
+    </div>
+    <ol class="pb-steps">
+      
+        <li>
+          <span class="pb-step-n" aria-hidden="true">1</span>
+          <h3>Save the file</h3>
+          <p>Put PLAYBOOK.md in an empty project folder on your computer.</p>
+        </li>
+      
+        <li>
+          <span class="pb-step-n" aria-hidden="true">2</span>
+          <h3>Hand it to your agent</h3>
+          <p>Claude Code, Codex, Cursor, Gemini CLI or any coding agent. Paste the line below.</p>
+        </li>
+      
+        <li>
+          <span class="pb-step-n" aria-hidden="true">3</span>
+          <h3>Decide at every gate</h3>
+          <p>The agent does the work and stops twelve times for your yes. You never need to write code.</p>
+        </li>
+      
+    </ol>
+    <div class="pb-prompt">
+      <p class="pb-label">Your first message to the agent</p>
+      <p class="pb-prompt-text" id="start-prompt">Read PLAYBOOK.md fully, then take me through it from stage 1. Stop at every gate and wait for my answer.</p>
+      <button class="pb-copy" type="button" data-copy="#start-prompt">Copy</button>
+    </div>
+  </section>
+
+  <section class="pb-section pb-needs" aria-labelledby="needs-title">
+    <div class="section-head">
+      <div>
+        <h2 id="needs-title">What you need</h2>
+        <p class="pb-intro">Most of it is free. Your agent installs the tools with you at stage 4, so you only need to know what each one is for.</p>
+      </div>
+    </div>
+
+    <div class="pb-need-group">
+      <h3>Accounts</h3>
+      <ul class="pb-rows">
+        
+          <li>
+            <span class="pb-row-name">GitHub</span>
+            <span class="pb-row-tags"><span class="pb-cost">Free</span><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">Keeps your code and its history, hosts your app&#39;s site and the APK people download</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Expo</span>
+            <span class="pb-row-tags"><span class="pb-cost">Free plan</span><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">Builds the app in the cloud and sends updates straight to phones</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Google Play Console</span>
+            <span class="pb-row-tags"><span class="pb-cost">US$25 once</span><span class="pb-need">For Play</span></span>
+            <span class="pb-row-what">Your store page, testing and release. New personal accounts run a 12-tester, 14-day closed test first</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Supabase</span>
+            <span class="pb-row-tags"><span class="pb-cost">Free plan</span><span class="pb-need">If accounts</span></span>
+            <span class="pb-row-what">Sign-in, a database and file storage, for apps that sync</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">A domain</span>
+            <span class="pb-row-tags"><span class="pb-cost">~US$10 a year</span><span class="pb-need">Optional</span></span>
+            <span class="pb-row-what">A short address. GitHub Pages works free without one</span>
+          </li>
+        
+      </ul>
+    </div>
+
+    <div class="pb-need-group">
+      <h3>On your computer</h3>
+      <ul class="pb-rows">
+        
+          <li>
+            <span class="pb-row-name">An AI coding agent</span>
+            <span class="pb-row-tags"><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">Writes and runs the code with you</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Node.js (LTS)</span>
+            <span class="pb-row-tags"><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">Runs Expo and the build tools</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Git</span>
+            <span class="pb-row-tags"><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">Saves every version of your work</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">An Android phone and cable</span>
+            <span class="pb-row-tags"><span class="pb-need is-needed">Needed</span></span>
+            <span class="pb-row-what">The only true test of your app</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">VS Code or another editor</span>
+            <span class="pb-row-tags"><span class="pb-need">Helpful</span></span>
+            <span class="pb-row-what">To read what the agent wrote</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">GitHub CLI (gh)</span>
+            <span class="pb-row-tags"><span class="pb-need">Helpful</span></span>
+            <span class="pb-row-what">Lets the agent make repos and releases</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">JDK 17 and the Android SDK</span>
+            <span class="pb-row-tags"><span class="pb-need">Local builds</span></span>
+            <span class="pb-row-what">Only to build on your own computer; cloud builds skip them</span>
+          </li>
+        
+          <li>
+            <span class="pb-row-name">Python</span>
+            <span class="pb-row-tags"><span class="pb-need">Optional</span></span>
+            <span class="pb-row-what">Small helper scripts</span>
+          </li>
+        
+      </ul>
+    </div>
+
+    <div class="pb-need-group">
+      <h3>Skills for your agent <span class="pb-optional">optional, all free</span></h3>
+      <p class="pb-intro">Skills are instruction packs your agent reads before it works. Add one from your project folder with <code>npx skills add</code> and the repository's name.</p>
+      <ul class="pb-skills">
+        
+          <li>
+            <h4>Expo skills</h4>
+            <p>Code that follows current Expo practice: native UI, design system, animation</p>
+            <div class="pb-cmd"><code id="skill-1">npx skills add expo/skills</code><button class="pb-copy" type="button" data-copy="#skill-1" aria-label="Copy the command for Expo skills">Copy</button></div>
+          </li>
+        
+          <li>
+            <h4>React Native best practices</h4>
+            <p>Speed and structure in React Native</p>
+            <div class="pb-cmd"><code id="skill-2">npx skills add callstackincubator/agent-skills</code><button class="pb-copy" type="button" data-copy="#skill-2" aria-label="Copy the command for React Native best practices">Copy</button></div>
+          </li>
+        
+          <li>
+            <h4>impeccable</h4>
+            <p>Writes down who the app is for and its design system, then reviews screens</p>
+            <div class="pb-cmd"><code id="skill-3">npx skills add pbakaus/impeccable</code><button class="pb-copy" type="button" data-copy="#skill-3" aria-label="Copy the command for impeccable">Copy</button></div>
+          </li>
+        
+          <li>
+            <h4>Supabase agent skills</h4>
+            <p>Safe database rules, if your app uses Supabase</p>
+            <div class="pb-cmd"><code id="skill-4">npx skills add supabase/agent-skills</code><button class="pb-copy" type="button" data-copy="#skill-4" aria-label="Copy the command for Supabase agent skills">Copy</button></div>
+          </li>
+        
+          <li>
+            <h4>Modern web guidance</h4>
+            <p>Current practice for your app&#39;s website</p>
+            <div class="pb-cmd"><code id="skill-5">npx skills add GoogleChrome/modern-web-guidance</code><button class="pb-copy" type="button" data-copy="#skill-5" aria-label="Copy the command for Modern web guidance">Copy</button></div>
+          </li>
+        
+          <li>
+            <h4>Humanizer</h4>
+            <p>Store and site text that sounds like you, not like an AI</p>
+            <div class="pb-cmd"><code id="skill-6">npx skills add blader/humanizer</code><button class="pb-copy" type="button" data-copy="#skill-6" aria-label="Copy the command for Humanizer">Copy</button></div>
+          </li>
+        
+      </ul>
+    </div>
+  </section>
+
+  <section class="pb-section pb-stages" aria-labelledby="stages-title">
+    <div class="section-head">
+      <div>
+        <h2 id="stages-title">The twelve stages</h2>
+        <p class="pb-intro">Each stage ends at a gate: the agent stops, shows you what it made, and waits for your yes.</p>
+      </div>
+    </div>
+    <div class="pb-stage-layout">
+      <nav class="pb-index" aria-label="Stages">
+        <ol>
+          <li><a href="#idea"><span>1</span>Idea and brief</a></li><li><a href="#identity"><span>2</span>Name, icon and logo</a></li><li><a href="#look"><span>3</span>Look and feel</a></li><li><a href="#setup"><span>4</span>Project setup</a></li><li><a href="#data"><span>5</span>Data and backend</a></li><li><a href="#build"><span>6</span>Building it</a></li><li><a href="#quality"><span>7</span>Quality check</a></li><li><a href="#builds"><span>8</span>Builds and signing</a></li><li><a href="#site"><span>9</span>Website and privacy policy</a></li><li><a href="#listing"><span>10</span>Store listing</a></li><li><a href="#play"><span>11</span>Google Play Console</a></li><li><a href="#release"><span>12</span>Release and after</a></li>
+        </ol>
+      </nav>
+      <ol class="pb-stage-list">
+        
+          <li class="pb-stage" id="idea">
+            <p class="pb-stage-n">Stage 1 of 12</p>
+            <h3>Idea and brief</h3>
+            <p class="pb-goal">Know exactly what you&#39;re building and for whom, before any code.</p>
+            <ul class="pb-points">
+              <li>The agent asks twelve questions at once, each with a suggested answer, so you can reply “defaults are fine”.</li><li>The answers that change everything: who uses it, offline or online, accounts or none, who sees whose data, where people will get it.</li><li>It writes PRODUCT.md, and for a bigger app PLAN.md with a decisions table: every open question with a suggested answer.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>You approve PRODUCT.md and the decisions table.</p>
+            <p class="pb-trap"><span>Watch out</span>Coding from a one-line idea. Two pages of brief save days of rework.</p>
+          </li>
+        
+          <li class="pb-stage" id="identity">
+            <p class="pb-stage-n">Stage 2 of 12</p>
+            <h3>Name, icon and logo</h3>
+            <p class="pb-goal">A name, a package name that never changes, and an icon people know at a glance.</p>
+            <ul class="pb-points">
+              <li>Pick the package name, like com.you.appname, now. It can&#39;t change after the first Play upload.</li><li>Ask for two or three icon directions side by side, at full size, 48 and 24 pixels, on light and dark.</li><li>An illustrated object that says what the app is beats letters and generic shapes. Your own sketch beats a drawing made from nothing.</li><li>The agent renders every size from one SVG with a script, including a white notification icon.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>You approve the name, the package name and the icon at full and tiny size.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="look">
+            <p class="pb-stage-n">Stage 3 of 12</p>
+            <h3>Look and feel</h3>
+            <p class="pb-goal">A look that belongs to this app alone, written down so every screen follows it.</p>
+            <ul class="pb-points">
+              <li>Give the app its own world: a cinema for a film diary, paper and ink for a journal, the college calendar for a campus app.</li><li>The agent writes DESIGN.md: colours with rules, fonts, spacing, components, motion, do&#39;s and don&#39;ts.</li><li>See two or three palettes and key screens on one page before anything is built.</li><li>Avoid the signs of AI-made design: purple gradients, glows, gradient text, emoji labels, see-through panels over text.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>You approve the palette, type and key screens.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="setup">
+            <p class="pb-stage-n">Stage 4 of 12</p>
+            <h3>Project setup</h3>
+            <p class="pb-goal">An empty app that already follows every rule.</p>
+            <ul class="pb-points">
+              <li>Current Expo template with Expo Router and TypeScript, git, and a GitHub repo.</li><li>.gitignore covers keys from day one: credentials.json, *.jks, .env*.local, a private/ folder.</li><li>Two build profiles: preview makes an APK for testers, production makes the bundle for Play.</li><li>Type check, lint and tests from the start, a What&#39;s new entry, plain-words errors and a Report a problem button.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>The empty app opens on your phone and the checks pass.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="data">
+            <p class="pb-stage-n">Stage 5 of 12</p>
+            <h3>Data and backend</h3>
+            <p class="pb-goal">The least backend the app needs, private by default.</p>
+            <ul class="pb-points">
+              <li>One phone only: a local database, no server, the simplest privacy policy.</li><li>Backup without a server: an export file the user keeps, locked with a passphrase.</li><li>Accounts and sync: Supabase, with row-level security on every table and the schema saved in the repo.</li><li>Accounts mean a Delete account button and a public page on deleting data. Play requires both.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>The database is set up and its security rules are tested.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="build">
+            <p class="pb-stage-n">Stage 6 of 12</p>
+            <h3>Building it</h3>
+            <p class="pb-goal">The app, in milestones you can see.</p>
+            <ul class="pb-points">
+              <li>Milestone 0 is a skeleton you can tap through. Then features, in the plan&#39;s order.</li><li>After each one the agent runs the checks, looks at the screens, updates HANDOFF.md, commits, and says what it didn&#39;t check.</li><li>Ask for a demo mode with made-up data and a worst-case data set.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>At every milestone, you try it and say go.</p>
+            <p class="pb-trap"><span>Watch out</span>Ten features before you open the app once. Look early and often.</p>
+          </li>
+        
+          <li class="pb-stage" id="quality">
+            <p class="pb-stage-n">Stage 7 of 12</p>
+            <h3>Quality check</h3>
+            <p class="pb-goal">Nothing embarrassing leaves your computer.</p>
+            <ul class="pb-points">
+              <li>Checks pass and expo-doctor is clean; packages match your Expo version.</li><li>Worst-case data on every screen: long names, empty lists, huge numbers, the biggest font.</li><li>Light and dark, contrast, 48 dp tap areas, screen reader labels, offline messages.</li><li>Only the permissions you meant are in the built app.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>Every line of the checklist is ticked.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="builds">
+            <p class="pb-stage-n">Stage 8 of 12</p>
+            <h3>Builds and signing</h3>
+            <p class="pb-goal">A signed APK for testers and a signed bundle for Play, checked first.</p>
+            <ul class="pb-points">
+              <li>Cloud builds with EAS: one command for the APK, one for the bundle.</li><li>The first build creates your signing key. Keep a private backup: lose it and you can&#39;t update the app.</li><li>Raise versionCode for every build you release.</li><li>Check every file: the same signing key as before, the right version, the right update channel, no hardware required.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>Both files pass every check.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="site">
+            <p class="pb-stage-n">Stage 9 of 12</p>
+            <h3>Website and privacy policy</h3>
+            <p class="pb-goal">A page people can find, and a privacy policy Play accepts.</p>
+            <ul class="pb-points">
+              <li>A small site on GitHub Pages: what it is, screenshots from demo data, a download button.</li><li>privacy.html written from facts in the code, and delete-account.html if there are accounts.</li><li>The download button points at releases/latest/download/app.apk, so it never needs editing.</li><li>A 1200 by 630 link preview image under 300 KB, so WhatsApp shows it.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>You read the site and the privacy policy before they go live.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="listing">
+            <p class="pb-stage-n">Stage 10 of 12</p>
+            <h3>Store listing</h3>
+            <p class="pb-goal">Everything Play asks for, written down before you open Play Console.</p>
+            <ul class="pb-points">
+              <li>listing.md: name (30 characters), short description (80), full description (4000), release notes (500).</li><li>play-console.md: an answer for every form, from what the code really does, including Data safety.</li><li>graphics/: a 512 px icon, a 1024 by 500 feature graphic and phone screenshots, made by script from demo data.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>You read the listing and the Data safety answers.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="play">
+            <p class="pb-stage-n">Stage 11 of 12</p>
+            <h3>Google Play Console</h3>
+            <p class="pb-goal">The app created, tested and live.</p>
+            <ul class="pb-points">
+              <li>Create the app, fill every form from your notes, upload the first bundle by hand to a closed test.</li><li>Invite at least 12 testers and keep them in for 14 days in a row. Start early and invite spares.</li><li>Apply for production when Play offers it.</li><li>Afterwards the agent can upload new versions for you through the Play Developer API with a service account.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>Play approves production access.</p>
+            
+          </li>
+        
+          <li class="pb-stage" id="release">
+            <p class="pb-stage-n">Stage 12 of 12</p>
+            <h3>Release and after</h3>
+            <p class="pb-goal">The same version everywhere, then steady small updates.</p>
+            <ul class="pb-points">
+              <li>Release day in one go: push, a GitHub release with the fixed-name APK, the site, Play with release notes, HANDOFF.md.</li><li>JavaScript-only fixes go out as over-the-air updates, each with a new What&#39;s new.</li><li>Anything native needs a new build and a check on a real phone.</li><li>Listen through Report a problem emails and Play reviews. Fix, note, ship.</li>
+            </ul>
+            <p class="pb-gate"><span>Gate</span>The same version is live everywhere, and HANDOFF.md says so.</p>
+            
+          </li>
+        
+      </ol>
+    </div>
+  </section>
+
+  <section class="pb-section pb-rules" aria-labelledby="rules-title">
+    <div class="section-head">
+      <div>
+        <h2 id="rules-title">Ground rules</h2>
+        <p class="pb-intro">They hold at every stage. Your agent reads them first.</p>
+      </div>
+    </div>
+    <ol class="pb-rule-grid">
+      
+        <li><h3>Never print a key</h3><p>Passwords, API keys and signing keys stay in environment variables or a private file git ignores.</p></li>
+      
+        <li><h3>Ask before it leaves the computer</h3><p>Pushing, publishing, uploading, creating accounts, sending notifications: the agent asks first.</p></li>
+      
+        <li><h3>No programmer text on screen</h3><p>“No connection. Check your internet and try again.” Never an error code.</p></li>
+      
+        <li><h3>Ask before removing anything</h3><p>A confirm step for every delete, and undo where you can.</p></li>
+      
+        <li><h3>Every update says what&#39;s new</h3><p>A few plain lines after each update, over-the-air ones too.</p></li>
+      
+        <li><h3>No hardware required</h3><p>Camera, GPS and portrait-only screens stay optional, or Play hides the app from some phones.</p></li>
+      
+        <li><h3>Readable for everyone</h3><p>Strong contrast, 48 dp tap areas, text that grows with the phone&#39;s font size.</p></li>
+      
+        <li><h3>Demo data for every picture</h3><p>Screenshots and store images never show real people&#39;s data.</p></li>
+      
+        <li><h3>Keep a HANDOFF.md</h3><p>What works, what&#39;s released, what&#39;s open. Any agent can pick up from it.</p></li>
+      
+    </ol>
+  </section>
+
+  <section class="pb-section pb-traps" aria-labelledby="traps-title">
+    <div class="section-head">
+      <div>
+        <h2 id="traps-title">Traps we fell into</h2>
+        <p class="pb-intro">Building four apps taught these. You can skip them.</p>
+      </div>
+    </div>
+    <ul class="pb-trap-list">
+      
+        <li><p class="pb-trap-what">People ended up with two separate apps</p><p class="pb-trap-fix">The package name changed after release. Decide it before the first upload.</p></li>
+      
+        <li><p class="pb-trap-what">An update didn&#39;t reach some phones</p><p class="pb-trap-fix">Builds have different runtimes. Send updates to every runtime still in use.</p></li>
+      
+        <li><p class="pb-trap-what">Keys sat in the project folder</p><p class="pb-trap-fix">Ignore key files from day one and delete downloaded keys after use.</p></li>
+      
+        <li><p class="pb-trap-what">A release broke the download button</p><p class="pb-trap-fix">The fixed-name APK was missing. Attach the APK under both names.</p></li>
+      
+        <li><p class="pb-trap-what">Play said the app “requires a portrait screen”</p><p class="pb-trap-fix">Locking orientation counts as required hardware. Mark it optional.</p></li>
+      
+        <li><p class="pb-trap-what">The free database went to sleep</p><p class="pb-trap-fix">Free projects pause after a week. Add a daily keep-alive ping.</p></li>
+      
+        <li><p class="pb-trap-what">The APK wouldn&#39;t download on some networks</p><p class="pb-trap-fix">GitHub&#39;s file server is blocked there. Mirror the APK on your own page.</p></li>
+      
+        <li><p class="pb-trap-what">The release build wouldn&#39;t open on the emulator</p><p class="pb-trap-fix">ARM-only builds need a phone, or an emulator build with x86_64.</p></li>
+      
+        <li><p class="pb-trap-what">The store text sounded like an AI</p><p class="pb-trap-fix">Ask for plain, specific sentences, then read it aloud before publishing.</p></li>
+      
+        <li><p class="pb-trap-what">An agent redid another session&#39;s work</p><p class="pb-trap-fix">Keep HANDOFF.md current, and start every session by reading it.</p></li>
+      
+    </ul>
+  </section>
+
+  <section class="pb-section pb-words" aria-labelledby="words-title">
+    <div class="section-head">
+      <h2 id="words-title">Words you'll meet</h2>
+    </div>
+    <dl class="pb-word-grid">
+      <div><dt>Expo, React Native</dt><dd>The toolkit: write the app once in TypeScript, and it runs as a real Android app.</dd></div><div><dt>EAS</dt><dd>Expo&#39;s cloud service that builds your app and sends updates.</dd></div><div><dt>APK</dt><dd>An Android app file people can install directly.</dd></div><div><dt>AAB</dt><dd>The app bundle you upload to Play; Play makes the APKs from it.</dd></div><div><dt>Package name</dt><dd>Your app&#39;s permanent id, like com.you.appname.</dd></div><div><dt>versionCode</dt><dd>A whole number that goes up with every build you release.</dd></div><div><dt>Signing key</dt><dd>Proves an update comes from you. Lose it and you can&#39;t update the app.</dd></div><div><dt>OTA update</dt><dd>New JavaScript reaches phones without a store release. Native changes still need a build.</dd></div><div><dt>Runtime</dt><dd>Which builds can take an over-the-air update. A native change makes a new one.</dd></div><div><dt>Channel</dt><dd>Where an update goes, like preview for testers and production for Play.</dd></div><div><dt>Closed test</dt><dd>A Play track for invited testers, required before a new personal account goes public.</dd></div><div><dt>Data safety</dt><dd>Play&#39;s form about the data your app collects. It must match your code and privacy policy.</dd></div><div><dt>RLS</dt><dd>Row-level security: database rules so each person sees only their own data.</dd></div><div><dt>F-Droid</dt><dd>An open app store. You can run your own repository on GitHub Pages.</dd></div><div><dt>R8 mapping file</dt><dd>R8 shrinks the app; the mapping file turns Play&#39;s crash reports back into readable names.</dd></div>
+    </dl>
+  </section>
+
+  <section class="pb-section pb-templates" aria-labelledby="templates-title">
+    <div class="section-head">
+      <div>
+        <h2 id="templates-title">Templates</h2>
+        <p class="pb-intro">A few from the file, ready to copy. PLAYBOOK.md has them all, with PRODUCT.md and PLAN.md too.</p>
+      </div>
+    </div>
+    <div class="pb-template-list">
+      
+        <details class="pb-template">
+          <summary><span class="pb-template-title">Intake questions</span><span class="pb-template-note">The agent sends these at stage 1.</span></summary>
+          <div class="pb-template-body">
+            <button class="pb-copy" type="button" data-copy="#tpl-1">Copy</button>
+            <pre id="tpl-1">1. In one sentence, what does the app do, and for whom?
+2. What should someone feel after a week of using it?
+3. Three apps it should beat, and one thing each does badly.
+4. Online or fully offline? Accounts, or none?
+5. Who can see whose data?
+6. Languages.
+7. Where will people get it: Google Play, a direct APK, F-Droid?
+8. Where does its content come from, and may you use it?
+9. Must-haves for version 1, and what can wait.
+10. Notifications? Home-screen widgets? Sharing images?
+11. Apps, sites or drawings you love the look of.
+12. Name ideas, and the package name com.&lt;you&gt;.&lt;app&gt; (permanent).</pre>
+          </div>
+        </details>
+      
+        <details class="pb-template">
+          <summary><span class="pb-template-title">Kickoff prompt</span><span class="pb-template-note">Paste it once the brief and design are agreed.</span></summary>
+          <div class="pb-template-body">
+            <button class="pb-copy" type="button" data-copy="#tpl-2">Copy</button>
+            <pre id="tpl-2">Read PLAYBOOK.md, PRODUCT.md, DESIGN.md and PLAN.md fully. Build the app one milestone at a time, starting at milestone 0. After each milestone: run the type check, lint and tests, look at the screens on a phone-sized preview, update HANDOFF.md, commit, and tell me in five lines what changed and what you did not check. Follow DESIGN.md exactly. Use demo data for every screenshot. Never print keys. Ask before pushing, publishing or creating any account.</pre>
+          </div>
+        </details>
+      
+        <details class="pb-template">
+          <summary><span class="pb-template-title">HANDOFF.md</span><span class="pb-template-note">Any agent can pick the project up from this.</span></summary>
+          <div class="pb-template-body">
+            <button class="pb-copy" type="button" data-copy="#tpl-3">Copy</button>
+            <pre id="tpl-3"># &lt;App&gt;: handoff
+
+Read this first. Updated &lt;date&gt;.
+
+## Start here
+&lt;One paragraph: what works, what&#39;s released, what&#39;s next.&gt;
+
+## Live
+| What | Where | Version |
+| --- | --- | --- |
+| Google Play | production / closed test | &lt;version&gt; (versionCode &lt;n&gt;) |
+| APK | GitHub release v&lt;version&gt; | &lt;app&gt;.apk |
+| Backend | &lt;project, migrations applied&gt; | |
+
+## How to build, test and release
+&lt;Commands and anything unusual.&gt;
+
+## Open work
+- &lt;dated item: what, why, what&#39;s left&gt;
+
+## Decisions
+- &lt;dated decision, who made it, why&gt;</pre>
+          </div>
+        </details>
+      
+        <details class="pb-template">
+          <summary><span class="pb-template-title">Release checklist</span><span class="pb-template-note">Copy it into your agent&#39;s task list on release day.</span></summary>
+          <div class="pb-template-body">
+            <button class="pb-copy" type="button" data-copy="#tpl-4">Copy</button>
+            <pre id="tpl-4">[ ] Quality check passes
+[ ] Version and versionCode raised, What&#39;s new updated, committed
+[ ] APK and bundle built, signed with the release key, and checked
+[ ] Code pushed
+[ ] GitHub release with versioned and fixed-name APK; download link checked
+[ ] Website version text updated and published
+[ ] Bundle, mapping file and release notes uploaded to Play
+[ ] HANDOFF.md updated
+[ ] Downloaded keys deleted; build folders cleared</pre>
+          </div>
+        </details>
+      
+        <details class="pb-template">
+          <summary><span class="pb-template-title">Prompts that work</span><span class="pb-template-note">Short asks that save hours.</span></summary>
+          <div class="pb-template-body">
+            <button class="pb-copy" type="button" data-copy="#tpl-5">Copy</button>
+            <pre id="tpl-5">Show me three icon directions side by side at 1024, 48 and 24 pixels, on light and dark.
+
+Fill every screen with worst-case data: very long names, empty lists, huge numbers, the biggest font. List what breaks and fix it.
+
+Read the built APK and tell me its signing certificate, versionCode, permissions and whether it requires any hardware.
+
+Write the Play Data safety answers from what the code actually does, and show me where each answer comes from.
+
+Before you end, update HANDOFF.md and tell me what you didn&#39;t check.</pre>
+          </div>
+        </details>
+      
+    </div>
+  </section>
+</div>
+
+<section class="closing pb-closing">
+  <div class="wrap closing-grid">
+    <div>
+      <h2>Your first app can be on a phone this month.</h2>
+      <p class="actions">
+        <a class="button" href="PLAYBOOK.md" download="PLAYBOOK.md">Download PLAYBOOK.md</a>
+        <a class="button ghost" href="https://github.com/inigo-code/app-playbook" rel="noopener">See it on GitHub ↗</a>
+      </p>
+    </div>
+    <ul class="invite-list">
+      <li><a href="https://heartapps.github.io/" rel="noopener"><span class="invite-word">See</span><span class="invite-note">Four apps built this way, on Heart Apps</span><span class="invite-go" aria-hidden="true">→</span></a></li>
+      <li><a href="https://github.com/inigo-code/app-playbook/issues" rel="noopener"><span class="invite-word">Improve</span><span class="invite-note">Suggest a fix or a missing step on GitHub</span><span class="invite-go" aria-hidden="true">→</span></a></li>
+      <li><a href="https://inigo.co.in/contact/"><span class="invite-word">Ask</span><span class="invite-note">Run a workshop for your students</span><span class="invite-go" aria-hidden="true">→</span></a></li>
+    </ul>
+  </div>
+</section>
+<p class="sr-only" aria-live="polite" id="pb-status"></p>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name" translate="no"><span class="footer-mark"><img class="logo" src="assets/brand/logo-on-dark.svg" alt="" width="120" height="120" loading="lazy" decoding="async"></span><span class="footer-script"><img class="name-script" src="assets/brand/name-script-on-dark.svg" alt="" width="748" height="118" loading="lazy" decoding="async"><span class="sr-only">Inigo Papu Vinodhan</span></span></p>
+        <p class="muted">Assistant Professor<br>Department of Business Administration<br>St. Joseph&#39;s College (Autonomous), Tiruchirappalli</p>
+        <p class="footer-email"><a href="mailto:inigo@tosstheworld.org">inigo@tosstheworld.org</a></p>
+      </div>
+      <div>
+        <p class="footer-label">Read</p>
+        <ul class="footer-links">
+          <li><a href="https://inigo.co.in/articles/">Articles</a></li>
+          <li><a href="https://inigo.co.in/resources/">Resources</a></li>
+          <li><a href="https://inigo.co.in/press/">In the news</a></li>
+          <li><a href="https://inigo.co.in/playbook/">The App Playbook</a></li>
+        </ul>
+      </div>
+      
+      
+      <div>
+        <p class="footer-label">Seyalyst</p>
+        <ul class="footer-links">
+          <li><a class="with-icon" href="https://www.instagram.com/inigo_theseyalyst/" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>Instagram</a></li><li><a class="with-icon" href="https://www.linkedin.com/in/inigojoseph" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li><li><a class="with-icon" href="https://www.facebook.com/seyalyst/" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <p class="footer-label">Elsewhere</p>
+        <ul class="footer-links">
+          <li><a class="with-icon" href="https://www.sjctni.edu/Department/StaffProfile/T20BU51.pdf" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>College staff profile</a></li><li><a class="with-icon" href="https://www.facebook.com/inigotheseyalyst/" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>Facebook</a></li><li><a class="with-icon" href="https://github.com/daprofezza" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li><li><a class="with-icon" href="https://tosstheworld.org" rel="me noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5C5 15.7 2 12.2 2 8.6 2 5.9 4.1 4 6.6 4c1.9 0 3.6 1 5.4 3 1.8-2 3.5-3 5.4-3C19.9 4 22 5.9 22 8.6c0 3.6-3 7.1-10 11.9z"/></svg>TOSS Charitable Trust</a></li>
+          <li><a class="footer-heart with-icon" href="https://heartapps.github.io/" rel="noopener"><img src="assets/heart-apps/heart-apps.svg" alt="" width="20" height="20">Heart Apps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-base muted">© 2026 Inigo Papu Vinodhan</div>
+  </footer>
+
+  <a class="to-top" href="#main" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <div class="lb-bar">
+      <button type="button" class="lb-back" data-lb-close>← Back to the page</button>
+      <span class="lb-count" aria-live="polite"></span>
+      <button type="button" class="lb-x" data-lb-close aria-label="Close the photo">×</button>
+    </div>
+    <figure class="lb-stage"><img alt=""></figure>
+    <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">‹</button>
+    <button type="button" class="lb-nav lb-next" aria-label="Next photo">›</button>
+  </dialog>
+
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.getElementById("nav");
+    const label = (open) => {
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.textContent = open ? "Close" : "Menu";
+    };
+    if (Object.hasOwn(HTMLElement.prototype, "popover")) {
+      // Below laptop width the menu is a native popover: Esc, a tap outside it and the Back gesture close it,
+      // and focus goes back to the button. At laptop width it is the plain row of links again.
+      const narrow = matchMedia("(max-width: 1080px)");
+      const bar = toggle.closest(".topbar");
+      const place = () => nav.style.setProperty("--menu-top", Math.max(0, bar.getBoundingClientRect().bottom) + "px");
+      toggle.setAttribute("popovertarget", "nav");
+      const sync = () => {
+        if (narrow.matches) nav.setAttribute("popover", "auto");
+        else { nav.removeAttribute("popover"); label(false); }
+      };
+      nav.addEventListener("beforetoggle", (e) => { if (e.newState === "open") place(); });
+      nav.addEventListener("toggle", (e) => label(e.newState === "open"));
+      addEventListener("scroll", () => { if (nav.matches(":popover-open")) place(); }, { passive: true });
+      narrow.addEventListener("change", sync);
+      sync();
+    } else {
+      const setMenu = (open) => { label(open); nav.classList.toggle("open", open); };
+      toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); toggle.focus(); }
+      });
+    }
+
+    const calm = matchMedia("(prefers-reduced-motion: reduce)");
+
+    // "On this page" starts folded on a phone. Printing opens every answer, then puts the page back.
+    if (matchMedia("(max-width: 720px)").matches) document.querySelectorAll(".toc details").forEach((d) => (d.open = false));
+    let shut = [];
+    addEventListener("beforeprint", () => { shut = [...document.querySelectorAll(".faq details:not([open])")]; shut.forEach((d) => (d.open = true)); });
+    addEventListener("afterprint", () => { shut.forEach((d) => (d.open = false)); shut = []; });
+
+    // Sections and cards rise in once as they come into view, siblings a beat apart.
+    // The class comes off when the rise ends, so hover motion keeps its own quick timing.
+    if ("IntersectionObserver" in window && !calm.matches) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+      }, { rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll(".reveal, .clipping, .rail-item, .role-list li, .course-rows li").forEach((el) => io.observe(el));
+      const groups = ".cards > li, .note-grid > li, .article-grid > *, .scan-grid > li, .pub-cites > li, .talk-cards > li, .stage-talks > li, .principles > li, .about-trio li, .heart-apps > li, .facts-grid > div, .campaign-grid > li, .big-stats-row > li, .contact-grid > section, .entry-list > li, .timeline > li";
+      const blocks = ".section-head, .about-story, .about-stage, .about-teaching, .about-facts, .about-photo-row, .heart-intro, .contact-map, .contact-invite, .tool-feature, .article-lead, .wide-photo, .photo-pair, .cv-block, .scans, .notes-section > .section-head";
+      document.querySelectorAll(groups + ", " + blocks).forEach((el) => {
+        if (el.getBoundingClientRect().top < innerHeight * 0.9) return;   // already on screen: leave it be
+        if (el.parentElement && el.parentElement.closest(".rv")) return; // its section already rises
+        const i = el.parentElement ? [...el.parentElement.children].indexOf(el) % 4 : 0;
+        el.style.setProperty("--d", (el.matches(groups) ? i * 70 : 0) + "ms");
+        el.classList.add("rv");
+        const done = (e) => {
+          if (e.target !== el || e.propertyName !== "opacity") return;
+          el.classList.remove("rv", "in"); el.style.removeProperty("--d"); el.removeEventListener("transitionend", done);
+        };
+        el.addEventListener("transitionend", done);
+        io.observe(el);
+      });
+    }
+
+    // Back to top: shows only once the reader is a screen and a half down, so short pages never get it.
+    (() => {
+      const btn = document.querySelector(".to-top"), mark = document.querySelector(".top-mark");
+      if (!btn || !mark || !("IntersectionObserver" in window)) return;
+      btn.hidden = false;
+      new IntersectionObserver(([en]) => btn.classList.toggle("show", !en.isIntersecting)).observe(mark);
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" });
+        document.querySelector(".wordmark")?.focus({ preventScroll: true });
+      });
+    })();
+
+    // Main nav: one soft pill slides to whichever link the pointer or keyboard is on.
+    (() => {
+      const pill = document.createElement("span");
+      pill.className = "nav-pill"; pill.setAttribute("aria-hidden", "true");
+      nav.prepend(pill);
+      const go = (a) => {
+        if (nav.classList.contains("open") || matchMedia("(max-width: 1080px)").matches) return;
+        if (a.getAttribute("aria-current")) { pill.classList.remove("on"); return; }
+        if (!pill.classList.contains("on")) { pill.style.transition = "none"; requestAnimationFrame(() => (pill.style.transition = "")); }
+        pill.style.width = a.offsetWidth + "px";
+        pill.style.transform = `translateX(${a.offsetLeft}px)`;
+        pill.classList.add("on");
+      };
+      nav.querySelectorAll("a").forEach((a) => { a.addEventListener("pointerenter", () => go(a)); a.addEventListener("focus", () => go(a)); });
+      nav.addEventListener("pointerleave", () => pill.classList.remove("on"));
+      nav.addEventListener("focusout", (e) => { if (!nav.contains(e.relatedTarget)) pill.classList.remove("on"); });
+    })();
+
+    // Photo viewer: links to a photo open it here, over the page, with a back button.
+    // The browser's own back button closes it too.
+    (() => {
+      const box = document.querySelector(".lightbox");
+      if (!box || !box.showModal) return;
+      const img = box.querySelector(".lb-stage img"), count = box.querySelector(".lb-count");
+      const isPhoto = (a) => /\.(webp|jpe?g|png)$/i.test(a.getAttribute("href") || "") && a.querySelector("img");
+      let set = [], at = 0, pushed = false;
+      const show = (i) => {
+        at = (i + set.length) % set.length;
+        const a = set[at], t = a.querySelector("img");
+        img.src = a.href; img.alt = t.alt || "";
+        count.textContent = set.length > 1 ? `${at + 1} of ${set.length}` : "";
+        box.classList.toggle("single", set.length < 2);
+      };
+      const close = () => { if (pushed) { pushed = false; history.back(); } else if (box.open) box.close(); };
+      document.addEventListener("click", (e) => {
+        const a = e.target.closest("a");
+        if (!a || !isPhoto(a) || e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        const scope = a.closest("ul, ol, section, main") || document;
+        set = [...scope.querySelectorAll("a")].filter(isPhoto);
+        show(set.indexOf(a));
+        box.showModal();
+        history.pushState({ lightbox: true }, ""); pushed = true;
+      });
+      addEventListener("popstate", () => { pushed = false; if (box.open) box.close(); });
+      box.addEventListener("cancel", (e) => { e.preventDefault(); close(); });
+      box.querySelectorAll("[data-lb-close]").forEach((b) => b.addEventListener("click", close));
+      box.addEventListener("click", (e) => { if (e.target === box || e.target.classList.contains("lb-stage")) close(); });
+      box.querySelector(".lb-prev").addEventListener("click", () => show(at - 1));
+      box.querySelector(".lb-next").addEventListener("click", () => show(at + 1));
+      box.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(at - 1); if (e.key === "ArrowRight") show(at + 1); });
+    })();
+  </script>
+</body>
+</html>
