@@ -1,0 +1,5 @@
+# The page copy and its assets come from inigo.co.in (mirror.mjs); keep them out of GitHub's language stats.
+assets/** linguist-vendored
+index.html linguist-generated
+mirror.mjs linguist-vendored
+*.md linguist-detectable

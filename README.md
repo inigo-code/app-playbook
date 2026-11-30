@@ -26,7 +26,7 @@ Read PLAYBOOK.md fully, then take me through it from stage 1. Stop at every gate
 
 **3. Decide at every gate.** Read what the agent shows you, ask questions, then say yes or ask for changes.
 
-## Twelve stages, twelve gates
+## The map
 
 <p align="center"><img src="assets/readme/stages.png" alt="The twelve stages, each ending at a gate: 1 Idea and brief, 2 Name, icon and logo, 3 Look and feel, 4 Project setup, 5 Data and backend, 6 Building it, 7 Quality check, 8 Builds and signing, 9 Website and privacy policy, 10 Store listing, 11 Google Play Console, 12 Release and after." width="100%"></p>
 
