@@ -38,7 +38,7 @@ Read PLAYBOOK.md fully, then take me through it from stage 1. Stop at every gate
 |---|---|---|
 | 1 | Idea and brief | You approve PRODUCT.md and the decisions table |
 | 2 | Name, icon and logo | You approve the name, the permanent package name and the icon at full and tiny size |
-| 3 | Look and feel | You approve the palette, the type and the key screens |
+| 3 | Look and feel | You pick numbers from a board of real designs, then approve the palette, the type and the key screens |
 | 4 | Project setup | The empty app opens on your phone and the checks pass |
 | 5 | Data and backend | The database is set up and its security rules are tested |
 | 6 | Building it | You try each milestone and say go |
